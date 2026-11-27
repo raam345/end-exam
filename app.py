@@ -2,6 +2,10 @@ def addition(number1, number2):
     return number1 + number2
 
 
+def subtraction(number1, number2):
+    return number1 - number2
+
+
 def main():
     print("Simple Calculator")
     print("1. Addition")
@@ -13,7 +17,9 @@ def main():
         number2 = float(input("Enter the second number: "))
         print("Result:", addition(number1, number2))
     elif choice == "2":
-        print("Subtraction will be added in the next feature.")
+        number1 = float(input("Enter the first number: "))
+        number2 = float(input("Enter the second number: "))
+        print("Result:", subtraction(number1, number2))
     else:
         print("Invalid choice. Please choose 1 or 2.")
 
